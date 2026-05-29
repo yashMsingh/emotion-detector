@@ -1,0 +1,9 @@
+venv/
+cache/
+test_chunks/
+train_chunks/
+*.npy
+__pycache__/
+.env
+models/
+.ipynb_checkpoints/
